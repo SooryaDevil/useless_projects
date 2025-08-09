@@ -1,4 +1,4 @@
-pseudo coders 🎯
+pseud coders 🎯
 Basic Details
 Team Name: pseudo coders
 Team Members
