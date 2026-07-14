@@ -3,7 +3,7 @@ Basic Details
 Team Name: pseudo coders
 Team Members
 Team Lead: karthik s s - CUCEK
-Member 1:  suryadev - CUCEK
+Member 1:  sooryadev - CUCEK
 
 Project Description
 A web app that helps students find their way to professors’ offices inside a 5-floor college building. Select a department, pick a teacher, and the app highlights the shortest route on an interactive floor map. Each department is color-coded for quick recognition.
